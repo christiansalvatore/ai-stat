@@ -1,53 +1,71 @@
-# Artificial Intelligence | STAT (formerly, The Hadron Academy)
-y2025-2026
-<br>
-Scuola Universitaria Superiore IUSS Pavia
-<br>
-Contact: christian.salvatore@iusspavia.it
+# Introduction to Artificial Intelligence
 
-## Covered topics (Elements + Advanced)
-* Machine learning and the «data life cycle» in healthcare
-* Validation and classification metrics
-* Feature extraction
-* Feature selection
-* ML classifiers
-* Model implementation in medicine
+**PhD in Statistics (STAT)** · Scuola Universitaria Superiore IUSS Pavia
+<br>
+**Edition:** December 2026 · 10 hours
+<br>
+**Contact:** christian.salvatore@iusspavia.it
 
-## Program
-### Elements
-* __Lesson #1__ __(Dec 15, 2025 \| 11:00-13:00)__ <br>
+---
+
+## Course schedule
+
+### Day 1 · Tuesday, 15 December 2026
+
+| Time | Topic |
+|---|---|
+| 11:00 – 12:00 | Machine learning, artificial intelligence and deep learning |
+| 12:00 – 13:00 | Healthcare and clinical applications |
+| 14:00 – 15:00 | Validation approaches |
+| 15:00 – 16:00 | Metrics: from conventional, to AUC, to calibration |
+| 16:00 – 17:00 | Hands-on exercise 1 · AI-assisted decision making |
+
+### Day 2 · Wednesday, 16 December 2026
+
+| Time | Topic |
+|---|---|
+| 11:00 – 12:00 | Underfitting / overfitting · Feature extraction |
+| 12:00 – 13:00 | Feature selection |
+| 14:00 – 15:00 | Binary classifiers |
+| 15:00 – 16:00 | Hands-on exercise 2 · From an Excel file to a model |
+| 16:00 – 17:00 | Risks and pitfalls · Wrap-up · Multiple-choice test |
+
+## What to bring
+
+- **A laptop and a phone** for the hands-on exercises.
+- No other specific requirement.
+- Instructions for the exercises are given in class.
+
+## Assessment
+
+Multiple-choice test at the end of Day 2. The link to the test is shared in class.
+
+## Material
+
+Slides for this edition will be published here at the end of the course.
+<br>
+Slides from the previous edition (December 2025) are in the [slides](https://github.com/christiansalvatore/ai-stat/tree/main/slides) folder.
+
+---
+
+## Archive
+
+### December 2025
+#### Elements
+* __Lesson #1__ __(December 15, 2025 \| 11:00-13:00)__ <br>
 	* Overview
 	* Machine learning, artificial intelligence and deep learning
- 
-* __Lesson #2__ __(Dec 15, 2025 \| 14:00-17:00)__ <br>
+
+* __Lesson #2__ __(December 15, 2025 \| 14:00-17:00)__ <br>
 	* Validation approaches
 	* Metrics: from conventional, to AUC, to calibration
 
-* __Lesson #3__ __(Dec 16, 2025 \| 11:00-13:00)__ <br>
+* __Lesson #3__ __(December 16, 2025 \| 11:00-13:00)__ <br>
 
-* __Lesson #4__ __(Dec 16, 2025 \| 14:00-17:00)__ <br>
- 
-<br>
+* __Lesson #4__ __(December 16, 2025 \| 14:00-17:00)__ <br>
 
-## Material
-[__[Slides-Elements]__](https://github.com/christiansalvatore/ai-stat/tree/main/slides)
-<br>
-[__[Slides-Advanced]__](TBD)
-<br>
-
-## Exam
-[__[Link-Elements]__](https://docs.google.com/forms/d/e/1FAIpQLSd3t80ZG4UozdJkibt1LEcdNOrGME7T7Rfh-uqNH-wjujHwUA/viewform?usp=publish-editor)
-
-<br>
-
-## Comments and suggestions
-Please, leave any comment/suggestion about the course [TBD]().
-
-_______________________________________________________________________________
-
-## Archive
-## 2024-2025
-### Elements
+### 2024-2025
+#### Elements
 * __Lesson #1__ __(November 25, 2024 \| 11:00-13:00)__ <br>
 	* Overview
  	* Machine learning in healthcare
@@ -66,7 +84,7 @@ _______________________________________________________________________________
 	* Feature selection
 	* Support Vector Machine
 
-### Advanced
+#### Advanced
 * __Lesson #1__ __(January 14, 2025 \| 11:00-13:00)__ <br>
 	* Overview
  	* Machine learning in healthcare
@@ -97,8 +115,8 @@ _______________________________________________________________________________
   	* Segmentation
 	* </> python lab
 
-## 2023-2024
-### Elements
+### 2023-2024
+#### Elements
 * __Lesson #1__ __(November 14, 2023 \| 11:00-13:00)__ <br>
 	* Overview
  	* Machine learning in healthcare
@@ -117,7 +135,7 @@ _______________________________________________________________________________
 	* Support Vector Machine
 	* Example of ML use in clinics
 
-### Advanced
+#### Advanced
 * __Lesson #1__ __(December 12, 2023 \| 11:00-13:00)__ <br>
 	* Radiomics
  
