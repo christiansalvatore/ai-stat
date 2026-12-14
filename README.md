@@ -12,23 +12,30 @@
 
 ### Day 1 · Tuesday, 15 December 2026
 
-| Time | Topic |
-|---|---|
-| 11:00 – 12:00 | Machine learning, artificial intelligence and deep learning |
-| 12:00 – 13:00 | Healthcare and clinical applications |
-| 14:00 – 15:00 | Validation approaches |
-| 15:00 – 16:00 | Metrics: from conventional, to AUC, to calibration |
-| 16:00 – 17:00 | Hands-on exercise 1 · AI-assisted decision making |
+| Time | Topic | Room · Zoom |
+|---|---|---|
+| 11:00 – 12:00 | Machine learning, artificial intelligence and deep learning | [Aula 1](https://iusspavia.zoom.us/my/ma.aula1) |
+| 12:00 – 13:00 | Healthcare and clinical applications | [Aula 1](https://iusspavia.zoom.us/my/ma.aula1) |
+| 14:00 – 15:00 | Validation approaches | [Open Space](https://iusspavia.zoom.us/my/ma.openspace) |
+| 15:00 – 16:00 | Metrics: from conventional, to AUC, to calibration | [Open Space](https://iusspavia.zoom.us/my/ma.openspace) |
+| 16:00 – 17:00 | Hands-on exercise 1 · AI-assisted decision making | [Open Space](https://iusspavia.zoom.us/my/ma.openspace) |
 
 ### Day 2 · Wednesday, 16 December 2026
 
-| Time | Topic |
-|---|---|
-| 11:00 – 12:00 | Underfitting / overfitting · Feature extraction |
-| 12:00 – 13:00 | Feature selection |
-| 14:00 – 15:00 | Binary classifiers · Class imbalance |
-| 15:00 – 16:00 | Hands-on exercise 2 · From an Excel file to a model |
-| 16:00 – 17:00 | Risks and pitfalls · Wrap-up · Multiple-choice test |
+| Time | Topic | Room · Zoom |
+|---|---|---|
+| 09:00 – 10:00 | Underfitting / overfitting · Feature extraction | [Aula 1](https://iusspavia.zoom.us/my/ma.aula1) |
+| 10:00 – 11:00 | Feature selection | [Aula 1](https://iusspavia.zoom.us/my/ma.aula1) |
+| 11:00 – 12:00 | Binary classifiers · Class imbalance | [Aula 1](https://iusspavia.zoom.us/my/ma.aula1) |
+| 13:00 – 14:00 | Hands-on exercise 2 · From an Excel file to a model | [Aula 1](https://iusspavia.zoom.us/my/ma.aula1) |
+| 14:00 – 15:00 | Risks and pitfalls · Wrap-up · Multiple-choice test | [Aula 1](https://iusspavia.zoom.us/my/ma.aula1) |
+
+## Where
+
+All lessons take place at IUSS, Marelli site. Each room has its own Zoom link:
+
+- **Aula 1**: https://iusspavia.zoom.us/my/ma.aula1
+- **Open Space** (Day 1 afternoon): https://iusspavia.zoom.us/my/ma.openspace
 
 ## What to bring
 
