@@ -1,4 +1,4 @@
-﻿# Introduction to Artificial Intelligence
+# Introduction to Artificial Intelligence
 
 **PhD in Statistics (STAT)** · Scuola Universitaria Superiore IUSS Pavia
 <br>
