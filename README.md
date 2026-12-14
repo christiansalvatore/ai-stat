@@ -1,4 +1,4 @@
-# Introduction to Artificial Intelligence
+﻿# Introduction to Artificial Intelligence
 
 **PhD in Statistics (STAT)** · Scuola Universitaria Superiore IUSS Pavia
 <br>
@@ -26,7 +26,7 @@
 |---|---|
 | 11:00 – 12:00 | Underfitting / overfitting · Feature extraction |
 | 12:00 – 13:00 | Feature selection |
-| 14:00 – 15:00 | Binary classifiers |
+| 14:00 – 15:00 | Binary classifiers · Class imbalance |
 | 15:00 – 16:00 | Hands-on exercise 2 · From an Excel file to a model |
 | 16:00 – 17:00 | Risks and pitfalls · Wrap-up · Multiple-choice test |
 
