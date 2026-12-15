@@ -1,6 +1,6 @@
 # Introduction to Artificial Intelligence
 
-**PhD in Statistics (STAT)** · Scuola Universitaria Superiore IUSS Pavia
+**PhD in Science and Technology for Advanced Therapies (STAT)** · Scuola Universitaria Superiore IUSS Pavia
 <br>
 **Edition:** December 2026 · 10 hours
 <br>
