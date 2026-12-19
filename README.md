@@ -64,8 +64,6 @@ Multiple-choice test at the end of Day 2. The link to the test is shared in clas
 
 Extra material, not covered in class: [Handling imbalanced datasets](slides/2026-12/extra/class-imbalance-handling.pdf) · [Machine learning for imaging and data in healthcare: clinical examples](slides/2026-12/extra/ml-for-imaging-and-data-in-healthcare-clinical-examples.pdf)
 <br>
-The PowerPoint files are archived in [slides/2026-12/pptx](https://github.com/christiansalvatore/ai-stat/tree/main/slides/2026-12/pptx).
-<br>
 Slides from the previous edition (December 2025) are in the [slides](https://github.com/christiansalvatore/ai-stat/tree/main/slides) folder.
 
 ---
