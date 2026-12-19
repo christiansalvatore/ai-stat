@@ -25,7 +25,7 @@
 |---|---|---|
 | 09:00 – 10:00 | Underfitting / overfitting · Feature extraction | [Aula 1](https://iusspavia.zoom.us/my/ma.aula1) |
 | 10:00 – 11:00 | Feature selection | [Aula 1](https://iusspavia.zoom.us/my/ma.aula1) |
-| 11:00 – 12:00 | Binary classifiers · Class imbalance | [Aula 1](https://iusspavia.zoom.us/my/ma.aula1) |
+| 11:00 – 12:00 | Binary classifiers | [Aula 1](https://iusspavia.zoom.us/my/ma.aula1) |
 | 13:00 – 14:00 | Hands-on exercise 2 · From an Excel file to a model | [Aula 1](https://iusspavia.zoom.us/my/ma.aula1) |
 | 14:00 – 15:00 | Risks and pitfalls · Wrap-up · Multiple-choice test | [Aula 1](https://iusspavia.zoom.us/my/ma.aula1) |
 
@@ -48,7 +48,23 @@ Multiple-choice test at the end of Day 2. The link to the test is shared in clas
 
 ## Material
 
-Slides for this edition will be published here at the end of the course.
+**Slides of this edition (December 2026):** [slides/2026-12](https://github.com/christiansalvatore/ai-stat/tree/main/slides/2026-12) folder.
+
+| # | Slides (PDF) |
+|---|---|
+| L0 | [Overview](slides/2026-12/L0__overview.pdf) |
+| L01 | [Machine learning, artificial intelligence and deep learning](slides/2026-12/L01__machinelearning.pdf) |
+| L02 | [Validation and evaluation](slides/2026-12/L02__validation-evaluation.pdf) |
+| E1 | [Hands-on exercise 1 · AI-assisted decision making](slides/2026-12/E1__ai-assisted-decision-making.pdf) |
+| L03 | [Underfitting / overfitting](slides/2026-12/L03__underfitting-overfitting.pdf) |
+| L04 | [Feature extraction](slides/2026-12/L04__feature-extraction.pdf) |
+| L05 | [Feature selection](slides/2026-12/L05__feature-selection.pdf) |
+| L06 | [Binary classifiers: logistic regression and support vector machine](slides/2026-12/L06__sl-support-vector-machine.pdf) |
+| L08 | [Risks, pitfalls and wrap-up](slides/2026-12/L08__risks-pitfalls-wrap-up.pdf) |
+
+Extra material, not covered in class: [Handling imbalanced datasets](slides/2026-12/extra/class-imbalance-handling.pdf) · [Machine learning for imaging and data in healthcare: clinical examples](slides/2026-12/extra/ml-for-imaging-and-data-in-healthcare-clinical-examples.pdf)
+<br>
+The PowerPoint files are archived in [slides/2026-12/pptx](https://github.com/christiansalvatore/ai-stat/tree/main/slides/2026-12/pptx).
 <br>
 Slides from the previous edition (December 2025) are in the [slides](https://github.com/christiansalvatore/ai-stat/tree/main/slides) folder.
 
